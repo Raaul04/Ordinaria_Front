@@ -1,0 +1,25 @@
+.IDCHARD{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 15px;
+    margin:10;
+    gap:20px;
+    border-radius: 10px;
+}
+.IDCHARD:hover{
+  
+    background-color: aquamarine;
+}
+
+.buttonId{
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.buttonId:hover{
+    cursor: pointer;
+    background-color: antiquewhite;
+    scale: 1.2;
+}

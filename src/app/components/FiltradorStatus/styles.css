@@ -1,0 +1,22 @@
+.FiltradorStatus{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap:5px;
+    padding: 5px;
+   
+}
+
+.btnFiltroStatus{
+    gap: 10px;
+    margin: 10;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.btnFiltroStatus:hover{
+    cursor: pointer;
+    background-color: beige;
+    scale:1.1
+}

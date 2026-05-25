@@ -1,0 +1,25 @@
+.HomeContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    flex-direction: column;
+    gap: 10px;
+    margin: 10;
+    width: 100%;
+}
+.HomeContainer h1{
+    width: 100%;
+     text-align: center;
+}
+
+.HomeContainer input{
+    border-radius: 10px;
+    padding: 10px;
+    margin:10;
+}
+
+.HomeContainer input:hover{
+    background-color: antiquewhite;
+    scale: 1.1;
+}

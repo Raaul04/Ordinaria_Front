@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import "./layout.css"
+import FiltradorGenero from "./components/FiltradorGenero/FiltradorGenero";
+import FiltradorStatus from "./components/FiltradorStatus/FiltradorStatus";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -24,7 +27,17 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body>{children}</body>
+      
+      <body>
+        <div className="Main">
+          <div className="LayoutContainer">
+            <h1>RICKY AND MORTY</h1>
+           <div className="childrenSlot">
+              {children}
+            </div>
+        </div>
+        </div>
+        </body>
     </html>
   );
 }

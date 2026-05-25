@@ -1,0 +1,27 @@
+.Main{
+        display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    background-color: rgb(207, 202, 155);
+    width: 100%;
+    min-height: 100vh;
+    gap:30px
+}
+
+.LayoutContainer{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    border: 1px solid salmon;
+    background-color: rgb(143, 188, 230);
+    padding: 60px 60px; 
+    border-radius: 10px; 
+    margin-top: 50px; 
+}
+
+
+.childrenSlot{
+    margin-top: 80px;
+}

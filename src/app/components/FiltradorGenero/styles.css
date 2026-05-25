@@ -1,0 +1,20 @@
+.FiltradorContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap:5px;
+    padding: 5px;
+}
+
+.btnFiltro{
+    gap: 10px;
+    margin: 10;
+    padding: 5px;
+    border-radius: 10px;
+}
+.btnFiltro:hover{
+    cursor: pointer;
+    background-color: beige;
+    scale:1.1
+}
