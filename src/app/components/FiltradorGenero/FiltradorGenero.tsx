@@ -1,5 +1,5 @@
 'use client'
-import { useEffect, useState } from "react"
+import { useState } from "react"
 import "./styles.css"
 
 const genders = ["Female", "Male", "Genderless", "unknown"]
@@ -12,20 +12,17 @@ type FiltradorGeneroProps = {
 const FiltradorGenero = ({CambioGenero }: FiltradorGeneroProps) => {
         const [gender, setGender] = useState<(typeof genders)[number]>("Male")
     
-        useEffect(() => {
-            CambioGenero(gender)
-        }, [gender, CambioGenero])
-
     const toggleGender = () => {
-        setGender((currentGender) =>
-            currentGender === "Female"
+        const nextGender =
+            gender === "Female"
                 ? "Male"
-                : currentGender === "Male"
+                : gender === "Male"
                     ? "Genderless"
-                    : currentGender === "Genderless"
+                    : gender === "Genderless"
                         ? "unknown"
                         : "Female"
-        )
+        setGender(nextGender)
+        CambioGenero(nextGender)
     }
 
     return (

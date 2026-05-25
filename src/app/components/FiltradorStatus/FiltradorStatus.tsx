@@ -1,5 +1,5 @@
 'use client'
-import { useEffect, useState } from "react"
+import { useState } from "react"
 import "./styles.css"
 
 const statuses = ["Alive", "Dead", "unknown"]
@@ -12,18 +12,15 @@ const FiltradorStatus = ({ CambioStatus }: FiltradorStatusProps) => {
     const [status, setStatus] = useState<(typeof statuses)[number]>("Alive")
 
     
-    useEffect(() => {
-        CambioStatus(status)
-    }, [status, CambioStatus])
-
     const toggleStatus = () => {
-        setStatus((currentStatus) =>
-            currentStatus === "Alive"
+        const nextStatus =
+            status === "Alive"
                 ? "Dead"
-                : currentStatus === "Dead"
+                : status === "Dead"
                     ? "unknown"
                     : "Alive"
-        )
+        setStatus(nextStatus)
+        CambioStatus(nextStatus)
     }
 
     return (

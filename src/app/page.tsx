@@ -1,7 +1,7 @@
 
 'use client'
 import "./page.css"
-import { useCallback, useEffect, useState } from "react"
+import { useEffect, useState } from "react"
 import CharacterCard from "./components/CharacterCard/CharacterCard"
 import { ResultsCharacter } from "./types/types"
 import api from "@/api/api"
@@ -60,16 +60,6 @@ const Home = () => {
 
   }, [page, activeSearch, gender, status])
 
-  const handleGenderChange = useCallback((nextGender: string) => {
-    setPage(1)
-    setGender(nextGender)
-  }, [])
-
-  const handleStatusChange = useCallback((nextStatus: string) => {
-    setPage(1)
-    setStatus(nextStatus)
-  }, [])
-
 
   if (loading) {
     return <h1>Loading...</h1>
@@ -79,10 +69,16 @@ const Home = () => {
     <div className="HomeContainer">
       <h1>Home</h1>
       <FiltradorGenero
-        CambioGenero={handleGenderChange}
+        CambioGenero={(nextGender) => {
+          setPage(1)
+          setGender(nextGender)
+        }}
       />
       <FiltradorStatus
-        CambioStatus={handleStatusChange}
+        CambioStatus={(nextStatus) => {
+          setPage(1)
+          setStatus(nextStatus)
+        }}
       />
       <input
         type="text"
